@@ -1,0 +1,94 @@
+.Toastify__toast-container {
+  width: min(380px, calc(100vw - 32px));
+}
+
+.Toastify__toast {
+  min-height: 56px;
+  margin-bottom: 10px;
+  padding: 12px 14px;
+  border: 1px solid #E4E7ED;
+  border-radius: 12px;
+  background: #FFFFFF;
+  color: #242F42;
+  box-shadow: 0 8px 24px rgba(36, 47, 66, 0.10);
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.Toastify__toast-body {
+  align-items: center;
+  margin: 0;
+  padding: 0 8px 0 4px;
+}
+
+.Toastify__toast-icon {
+  width: 20px;
+}
+
+.Toastify__close-button {
+  align-self: center;
+  color: #687386;
+  opacity: 0.75;
+}
+
+.Toastify__close-button:hover {
+  opacity: 1;
+}
+
+.Toastify__progress-bar {
+  height: 3px;
+}
+
+.Toastify__toast--success {
+  border-left: 4px solid #586C56;
+}
+
+.Toastify__toast--success .Toastify__toast-icon,
+.Toastify__toast--success .Toastify__progress-bar {
+  color: #586C56;
+  background: #586C56;
+}
+
+.Toastify__toast--error {
+  border-left: 4px solid #BA1A1A;
+}
+
+.Toastify__toast--error .Toastify__toast-icon,
+.Toastify__toast--error .Toastify__progress-bar {
+  color: #BA1A1A;
+  background: #BA1A1A;
+}
+
+.Toastify__toast--warning {
+  border-left: 4px solid #BAA42D;
+}
+
+.Toastify__toast--warning .Toastify__toast-icon,
+.Toastify__toast--warning .Toastify__progress-bar {
+  color: #BAA42D;
+  background: #CCBA77;
+}
+
+.Toastify__toast--info {
+  border-left: 4px solid #242F42;
+}
+
+.Toastify__toast--info .Toastify__toast-icon,
+.Toastify__toast--info .Toastify__progress-bar {
+  color: #242F42;
+  background: #CED5FF;
+}
+
+@media (max-width: 480px) {
+  .Toastify__toast-container {
+    top: 8px;
+    right: 8px;
+    left: auto;
+  }
+
+  .Toastify__toast {
+    min-height: 52px;
+    margin-bottom: 8px;
+  }
+}

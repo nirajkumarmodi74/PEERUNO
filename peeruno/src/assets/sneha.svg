@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Sneha Gupta">
+  <rect width="160" height="160" rx="80" fill="#F3F4F8"/>
+  <circle cx="80" cy="64" r="40" fill="#242F42"/>
+  <circle cx="80" cy="72" r="27" fill="#D7A28A"/>
+  <path d="M43 58c8-34 65-38 74 4-20-14-54-15-74-4z" fill="#242F42"/>
+  <path d="M31 160c6-49 92-49 98 0z" fill="#586C56"/>
+  <circle cx="69" cy="74" r="3" fill="#242F42"/>
+  <circle cx="91" cy="74" r="3" fill="#242F42"/>
+  <path d="M70 90c7 5 14 5 20 0" fill="none" stroke="#242F42" stroke-width="3" stroke-linecap="round"/>
+</svg>

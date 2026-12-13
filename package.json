@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "lucide-react": "^1.91.0",
+    "react-router-dom": "^7.18.7",
+    "react-toastify": "^11.2.0"
+  }
+}

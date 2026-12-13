@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Priya Verma">
+  <rect width="160" height="160" rx="80" fill="#FFF1B9"/>
+  <circle cx="80" cy="64" r="39" fill="#242F42"/>
+  <circle cx="80" cy="72" r="27" fill="#C98F72"/>
+  <path d="M45 58c7-34 64-38 70 4-20-15-52-15-70-4z" fill="#242F42"/>
+  <path d="M31 160c6-49 92-49 98 0z" fill="#BAA42D"/>
+  <circle cx="69" cy="74" r="3" fill="#242F42"/>
+  <circle cx="91" cy="74" r="3" fill="#242F42"/>
+  <path d="M70 90c7 5 14 5 20 0" fill="none" stroke="#242F42" stroke-width="3" stroke-linecap="round"/>
+</svg>
